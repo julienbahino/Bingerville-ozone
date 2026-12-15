@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Research data
+data/
+raw_data/
+*.7z
+*.zip
+*.csv
+
+# Generated outputs
+results/
+resultats/
+figures/
+outputs/
+
+# Temporary files
+*.tmp
+*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
