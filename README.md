@@ -58,8 +58,7 @@ The default dataset DOI can be overridden using the `--dataset-doi` option.
 
 The software implements exploratory quality-screening procedures rather than definitive metrological validation.
 
-The DOI-enabled code has been syntax-checked but has not been fully rerun following the attribution update.
-
+The DOI-enabled software was successfully tested on the complete Zenodo dataset, reproducing the numerical results and generating all 13 scientific figures in PNG, PDF and SVG formats.
 Users should consider incomplete temporal coverage, instrument alarms and the limitations of the available calibration documentation. Exploratory MDA8 values should not be interpreted as evidence of regulatory compliance.
 
 Original instrumental files remain unchanged.
