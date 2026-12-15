@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the observations using https://doi.org/10.5281/zenodo.25246441 when using the observations. Cite this software separately when using the analysis code."
+title: "Bingerville Ozone analysis pipeline"
+type: software
+authors:
+  - family-names: Bahino
+    given-names: Julien
+    affiliation: Université Félix Houphouët-Boigny, LASMES
+version: 0.2.0
